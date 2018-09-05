@@ -1,0 +1,1 @@
+https://host/bitrix/admin/1c_exchange.php?type=sale&mode=query&sessid=09b9c86b189a962bc2464fcf52b9d249
