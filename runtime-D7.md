@@ -1,17 +1,17 @@
 <pre>$arActivity = \Bitrix\Crm\ActivityTable::getList([
 		'select' => [
 			"ID",
-	        "OWNER_ID",
-	        'OWNER_TYPE_ID',
-	        'SUBJECT',
+	                 "OWNER_ID",
+	                 'OWNER_TYPE_ID',
+	                 'SUBJECT',
 			'DESCRIPTION',
-	        'DEADLINE',
-	        'DEAL',
-	        'DEAL.UF_CRM_1581074867100', 
-	        'CONTACT',
-	        'CONTACT.UF_CRM_5E411AF591A27',
-	        'COMPANY',
-	        'COMPANY.UF_CRM_5E411AF59FFE6'
+	                'DEADLINE',
+	                'DEAL',
+	                'DEAL.UF_CRM_1581074867100', 
+	                'CONTACT',
+	                'CONTACT.UF_CRM_5E411AF591A27',
+	                'COMPANY',
+	                'COMPANY.UF_CRM_5E411AF59FFE6'
 		],
 		'limit'=>100,
 		'filter'=>[
