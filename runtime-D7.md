@@ -1,4 +1,4 @@
-`$arActivity = \Bitrix\Crm\ActivityTable::getList([
+<pre>$arActivity = \Bitrix\Crm\ActivityTable::getList([
 		'select' => [
 			"ID",
 	        "OWNER_ID",
@@ -43,4 +43,4 @@
 	            'join_type' => 'left'
 	        ],
     	]		
-])->fetchAll();`
+])->fetchAll();</pre>
