@@ -21,26 +21,26 @@
 				"PROVIDER_TYPE_ID" => 'CALL',
 		],
 		'runtime' =>[
-	        'DEAL' => [
+	          'DEAL' => [
 	            'data_type' => '\Bitrix\Crm\DealTable',
 	            'reference' => array(
 	                '=this.OWNER_ID' => 'ref.ID'
 	            ),
 	            'join_type' => 'left'
-	        ],
-	        'CONTACT' => [
+	          ],
+	          'CONTACT' => [
 	            'data_type' => '\Bitrix\Crm\ContactTable',
 	            'reference' => array(
 	                '=this.OWNER_ID' => 'ref.ID'
 	            ),
 	            'join_type' => 'left'
-	        ],
-	        'COMPANY' => [
+	          ],
+	          'COMPANY' => [
 	            'data_type' => '\Bitrix\Crm\CompanyTable',
 	            'reference' => array(
 	                '=this.OWNER_ID' => 'ref.ID'
 	            ),
 	            'join_type' => 'left'
-	        ],
+	          ],
     	]		
 ])->fetchAll();</pre>
